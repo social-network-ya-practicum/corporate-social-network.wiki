@@ -1,1 +1,1 @@
-Welcome to the corporate-social-network wiki!
+Корпоративная соцсеть с картинками. 
